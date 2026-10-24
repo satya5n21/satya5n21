@@ -27,9 +27,9 @@ root@satyajit:~$ status
 
 > Currently working on...
 
-🔐 <a href="https://www.geeksforgeeks.org/devops/what-is-jenkins">some devops learnings</a>
+🚀 <a href="https://lab.satyabuilds.com/">Fun AI experiements</a>
 🔔 <a href="https://github.com/satya5n21/novapulse-notification-n-activity-feed">Backend notification engine</a>
-📡 <a href="https://www.geeksforgeeks.org/python/fastapi-tutorial">FastApi basics</a>
+♾️ <a href="https://www.geeksforgeeks.org/devops/what-is-jenkins/">Learning devops concepts</a>
 
 root@satyajit:~$ ls projects/
 
